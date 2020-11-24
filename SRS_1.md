@@ -1,15 +1,15 @@
-Software Requirements Specification
+# Software Requirements Specification
              for
-Provide human resource for any kind of job to do.
-Project Name: Superman
-Group No: 11
+## Provide human resource for any kind of job to do.
+## Project Name: Superman
+## Group No: 11
 
-Asif Al Rafi (1711819642)
-Sajan Mahmud Alvee (1610298642)
-Atia Rasul Akter (1513150642)
-Mohammad Munem Shahriar Hossain (1421206042)
+### Asif Al Rafi (1711819642)
+### Sajan Mahmud Alvee (1610298642)
+### Atia Rasul Akter (1513150642)
+### Mohammad Munem Shahriar Hossain (1421206042)
 
-22 November 2020
+### 22 November 2020
 
 
 
@@ -47,8 +47,8 @@ Revision	Submit Date	Author(s)	Description
 
 
 
-Chapter 1
-Introduction
+# Chapter 1
+# Introduction
 
 1.1 Purpose:	Our project going to be a website which will provide human resource for any kind of job to do.
 
@@ -58,8 +58,9 @@ phone number   and confirm it by email. For service providing portion, all peopl
 be registered with NID or passport copy.
 
 1.4 Risk Definition:	All people will be registered with NID or passport copy, So no safety issues.
-Chapter 2
-Overall-Description
+
+# Chapter 2
+# Overall-Description
 
 Perspective:
 By introducing new feature to the system we can solve the problem of handling a huge amount of people. It can save an enormous amount of time and reduce hassle and be very beneficial for all the people. Giving more central to the people will reduce the time of the whole process of registration. This software is highly efficient become it is user friendly and people of any age can use this. This software will promote online service system and make our life. 
@@ -86,8 +87,9 @@ The system will run on all operating systems and all modern browser.
 The software runs on the basis of internet so the user must have a strong internet connection in order to use it. Because of low speed internet there can be issues in updating current amount on screen. 
 2.5 Assumptions:
 We have made assumptions that the user have computer and internet operating knowledge and understands the English terms like done/cancel etc. 
-Chapter 3
-Requirements
+
+# Chapter 3
+# Requirements
 
 Functional requirements may involve calculations, technical details, data manipulation and processing, and other specific functionality that define what a system is supposed to accomplish. Behavioral requirements describe all the cases where the system uses the functional requirements, these are captured in use cases. Functional requirements are supported by non-functional requirements (also known as "quality requirements"), which impose constraints on the design or implementation (such as performance requirements, security, or reliability). Generally, functional requirements are expressed in the form "system must do “. while non-functional requirements take the form "system shall be required." The plan for implementing functional requirements is detailed in the system design, whereas non-functional requirements are detailed in the system architecture. 
 FUNCTIONAL: A typical functional requirement will contain a unique name and number, a brief summary, and a rationale. This information is used to help the reader understand why the requirement is needed, and to track the requirement through the development of the system. The crux of the requirement is the description of the required behavior, which must be clear and readable. The described behavior may come from organizational or business rules, or it may be discovered through elicitation sessions with users, stakeholders, and other experts within the organization. Many requirements may be uncovered during the use case development. When this happens, the requirements analyst may create a placeholder requirement with a name and summary, and research the details later, to be filled in when they are better known. 
