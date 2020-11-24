@@ -19,14 +19,14 @@ login.
 **Confirmation:**
 
 # As a user, I need
-  to sign up.
+# to sign up.
 1. User need to enter his or her fist name and surname.
 2. Secondly user need to enter mobile number or email address.
 3. And also create password to login.
 4. User also enter his or her date of birth.
 
 ## As a user, I need
-   to login.
+## to login.
 
 1. User can login with email or mobile number and sing up password.
 2. Incorrect user name, please try again.
@@ -34,7 +34,7 @@ login.
 4. Forgotten account, verified again by email.
 
 ### As a user, I need
-    a house cleaner today.
+### a house cleaner today.
 
 1. User can chose his or her house cleaner.
 2. User can fix work hour.
@@ -42,7 +42,7 @@ login.
 
 
 #### As a user, I need
-    a car diver today.
+#### a car diver today.
 
 1. User can chose his or her diver.
 2. User can fix diving hour.
@@ -50,7 +50,7 @@ login.
 4. User can chose different contract cost.
 
 ##### As a user, I need
-     to transport my contents.
+##### to transport my contents.
 
 1. User can chose his or her transporter.
 2. User can fix contents weight.
@@ -58,7 +58,7 @@ login.
 4. User can chose different contract cost.
 
 ###### As a user, I need
-      to cancel my contract.
+###### to cancel my contract.
 
 1. User can cancel his or her contract in 10 minute.
 2. User need to allocate his problem in comment box when he or she cancel his or her
