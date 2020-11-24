@@ -1,8 +1,8 @@
 Software Requirements Specification
-for
+             for
 Provide human resource for any kind of job to do.
 Project Name: Superman
-Group No:	11
+Group No: 11
 
 Asif Al Rafi (1711819642)
 Sajan Mahmud Alvee (1610298642)
@@ -157,7 +157,7 @@ You’ve now got a fully portable production system that can be worked on by any
 If you decide to use our services for ongoing support or maintenance then we can offer contracts that mean you have us available for as little or as much as you need us, when you need us. We can work with your existing suppliers and if required share any development work with other providers.
 We can also act as a ‘bridge’ between your business and other technical suppliers. We’d take the lead in any new feature enhancements and, where specified, share this work amongst your developer pool, be that internal or external. If there is a problem with your live application you simply call us and we’ll liaise with any required external suppliers to ensure that the problem is rectified.
 
-Appendices
+Appendices:
 Our website which will provide human resource for any kind of job to do. So, if you have Any kind of problem in your daily work, one solution, you need to use our Superman !
 
 
