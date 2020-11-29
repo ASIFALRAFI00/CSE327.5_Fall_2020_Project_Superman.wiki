@@ -9,7 +9,7 @@
 # Decisions:
 
 * Scripting PHP language and markup HTML language are selected for our project.
-*
+* We are going to use latest version of bootstrap for our framework.
 
 # Action:
 
