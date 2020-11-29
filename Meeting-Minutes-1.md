@@ -18,7 +18,8 @@
 
 ###  Action-------------------Allocated team member(s)-------Deadline
 Research Coding Standards--- MS, SA--------------------------------------11/29/2020
-Documentation Tool---------- AR, AA--------------------------------------11/29/2020
+
+Documentation Tool----------- AR, AA--------------------------------------11/29/2020
           
 
 
