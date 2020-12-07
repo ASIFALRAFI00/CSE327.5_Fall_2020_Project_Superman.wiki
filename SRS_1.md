@@ -53,6 +53,7 @@
 1.1 Purpose:	Our project going to be a website which will provide human resource for any kind of job to do.
 
 1.2 Intended Use:	Like, you need a house cleaner today, it will give you the path to contact the closest people from your location who are egger to do house hold chores. Your diver is not in work today. It will provide the closest peoples number, who are driver, with up to date documents and give you service. If you are new entrepreneur, then it’s for you. It will provide delivery man in less fees. In an office, you need aces transportation, it will provide transport in less fare.
+
 1.3 Product Scope:	If you need to use this website, all you have to do, just register via
 phone number   and confirm it by email. For service providing portion, all people will 
 be registered with NID or passport copy.
