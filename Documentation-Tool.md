@@ -11,4 +11,4 @@ Follow the steps showed in the YouTube video to have an idea how to use Xampp an
 
 YouTube Link: [Using Xampp](https://www.youtube.com/watch?v=5xnXHLHR3AE)
 
-[Installation](https://github.com/ASIFALRAFI00/CSE327.5_Fall_2020_Project_Superman/blob/main/xampp_install.pdf)
+[Installation_Process](https://github.com/ASIFALRAFI00/CSE327.5_Fall_2020_Project_Superman/blob/main/xampp_install.pdf)
