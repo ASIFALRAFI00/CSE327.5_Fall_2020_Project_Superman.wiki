@@ -10,3 +10,5 @@ YouTube Link: [Installation Xampp](youtube.com/watch?v=-f8N4FEQWyY)
 Follow the steps showed in the YouTube video to have an idea how to use Xampp and how to how to create website using Xampp. Video link below:
 
 YouTube Link: [Using Xampp](https://www.youtube.com/watch?v=5xnXHLHR3AE)
+
+[Installation](https://github.com/ASIFALRAFI00/CSE327.5_Fall_2020_Project_Superman/blob/main/xampp_install.pdf)
