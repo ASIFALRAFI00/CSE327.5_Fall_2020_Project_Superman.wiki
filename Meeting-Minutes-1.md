@@ -1,4 +1,4 @@
-## Date/Location: 11/29/2020, Google Classroom.
+## Date/Location: 11/29/2020, Google Meet.
 ## Attendees: Asif Al Rafi(AR), Sajan Mahmud Alvee(SA), Atia Rasul Akter(AA),
 
 ## Mohammad Munem Shahriar Hossain(MS)
