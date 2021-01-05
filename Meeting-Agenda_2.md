@@ -1,6 +1,6 @@
 # Meeting Agenda
 
-## Date/Location: 2-1-2019 at 10.00pm in Slack(Google Meet) 
+## Date/Location: 2-1-2019 at 10:00pm in Slack(Google Meet) 
 
 ## Information Updates/Reminders
 
