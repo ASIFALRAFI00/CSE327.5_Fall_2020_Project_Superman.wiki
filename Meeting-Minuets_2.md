@@ -1,4 +1,4 @@
-## Date/Location: 1/9/2021, Google Meet.
+## Date/Location: 2/1/2021, Google Meet.
 ## Attendees: Asif Al Rafi(AR), Sajan Mahmud Alvee(SA), Atia Rasul Akter(AA),
 
 ## Start Time: 10.00 pm
