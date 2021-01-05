@@ -1,19 +1,22 @@
-**User Story**
+## **User Story**
 
-**Card:**
+## **Card:**
 
-As a user, I need
-a house cleaner today.
-As a user, I need
-a car diver today.
-As a user, I need
-to transport my
-contents. As a user, I need to
-cancel my contract.
-As a user, I need to
-sign up.
-As a user, I need to
-login.
+### As a user, I need to sign up.
+
+### As a user, I need to login.
+
+### As a user, I need a house cleaner today.
+
+### As a user, I need a car diver today.
+
+### As a user, I need to transport my contents. 
+
+### As a user, I need to cancel my contract.
+
+### As a user, I can change my service plan.
+
+### As a user, I want to directly chat with my support.
 
 **User Story**
 **Confirmation:**
@@ -41,25 +44,36 @@ login.
 3. User can chose different contract cost.
 
 
-#### As a user, I need
-#### a car diver today.
+### As a user, I need
+### a car diver today.
 
 1. User can chose his or her diver.
 2. User can fix diving hour.
 3. User can locate his or her reaches location.
 4. User can chose different contract cost.
 
-##### As a user, I need
-##### to transport my contents.
+### As a user, I need
+### to transport my contents.
 
 1. User can chose his or her transporter.
 2. User can fix contents weight.
 3. User can locate his or her reaches location for transport contents.
 4. User can chose different contract cost.
 
-###### As a user, I need
-###### to cancel my contract.
+### As a user, I need
+### to cancel my contract.
 
 1. User can cancel his or her contract in 10 minute.
 2. User need to allocate his problem in comment box when he or she cancel his or her
 contract.
+
+### As a user, I can change my service plan.
+
+1. User can change his plan while he has an active service so that he can try another service.
+2. If a user is changing to a service with a higher value, the user value of the new service should be deducted from the user’s payment details  immediately.
+3. The user’s should receive a confirmation email.
+
+### As a user, I want to directly chat with my support.
+
+1. User can chat with the driver/house cleaner or other service holders. 
+2. User can see their details and information.3. Users can directly call them.
