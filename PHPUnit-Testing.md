@@ -83,7 +83,7 @@ And create tests folder and php file for test.
 
 ## Login test case:
 
-* <?php
+* `<`?php
 
 * namespace Tests\Feature;
 
