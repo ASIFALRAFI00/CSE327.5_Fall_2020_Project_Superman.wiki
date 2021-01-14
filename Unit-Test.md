@@ -1,6 +1,6 @@
 # PHPUnit test:
 
-## Introduction:
+## Overview:
 This extension aims to need zero config and to be highly configurable. If you have php in environment path and phpunit installed with composer or anywhere in your workspace as phpunit*. phar, zero config is needed. It will even fallback to spinning up a self-removing docker container to try and run your tests if it can't find php on your machine.
 
 ## Feeatures:
@@ -13,19 +13,19 @@ a.	"quick pick" window is shown where more complicated selections are needed
 3.	Color output
 4.	Available commands:
 
- a.	PHPUnit Test
+a.	PHPUnit Test
 
  i.	Tries to do the right thing (test class/method where cursor is or suite if file is phpunit.xml)
 
- b.	PHPUnit Test Nearest
+b.	PHPUnit Test Nearest
 
- c.	PHPUnit Test Suite
+c.	PHPUnit Test Suite
 
- d.	PHPUnit Test Directory
+d.	PHPUnit Test Directory
 
- e.	PHPUnit Rerun Last Test
+e.	PHPUnit Rerun Last Test
 
- f.	PHPUnit Stop Running Tests
+f.	PHPUnit Stop Running Tests
 
 ## Manual setup:
 
@@ -81,7 +81,7 @@ stopOnFailure=”true”>
 
 And create tests folder and php file for test.
 
-## Login test case:
+## Testing these login methods:
 
 * `<`?php
 
